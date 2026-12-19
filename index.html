@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiral Patel | Front-End Developer</title>
+  <meta name="description" content="Portfolio of Hiral Patel, a front-end developer building clean, responsive and user-focused websites.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23fff'%3EH.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,700;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="cursor-light" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#home" class="logo" aria-label="Hiral Patel, home">H.</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" data-section="home" class="is-active" aria-current="page">Home</a></li>
+        <li><a href="#about" data-section="about">About</a></li>
+        <li><a href="work.html" data-section="work">Work</a></li>
+        <li><a href="#skills" data-section="skills">Skills</a></li>
+        <li><a href="#experience" data-section="experience">Experience</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="label">Front-End Developer</p>
+          <h1>I build thoughtful digital <em>experiences.</em></h1>
+          <p class="hero-sub">Clean, responsive and user-focused websites, built with care.</p>
+          <div class="hero-actions">
+            <a href="work.html" class="btn btn-primary">
+              Explore My Work
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <a href="Hiral-Patel-Resume.pdf" class="btn btn-outline" download>
+              Download Résumé
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="editor reveal" id="editor" aria-label="Animated code editor">
+          <div class="editor-bar">
+            <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="tabs" role="tablist">
+              <button class="tab is-active" role="tab" aria-selected="true" data-lang="html">index.html</button>
+              <button class="tab" role="tab" aria-selected="false" data-lang="css">style.css</button>
+              <button class="tab" role="tab" aria-selected="false" data-lang="js">script.js</button>
+            </div>
+          </div>
+          <div class="editor-body">
+            <div class="gutter" id="gutter" aria-hidden="true"></div>
+            <pre class="code" id="code" aria-live="off"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="label">About Me</p>
+            <h2>A little about <em>me.</em></h2>
+            <p>I’m Hiral Patel, a front-end developer who enjoys creating clean, intuitive and responsive web experiences.</p>
+            <p>I focus on writing maintainable code, building user-friendly interfaces and turning ideas into real, functional products.</p>
+          </div>
+          <figure class="about-photo reveal"><img src="assets/images/about.png" alt="Portrait of Hiral Patel" loading="lazy"></figure>
+        </div>
+        <ul class="features" data-stagger>
+          <li><div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><div><h3>Build</h3><p>User-focused UIs</p></div></li>
+          <li><div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5" transform="translate(0 -2)"/></svg></div><div><h3>Write</h3><p>Clean &amp; scalable code</p></div></li>
+          <li><div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><div><h3>Create</h3><p>Smooth &amp; responsive experiences</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="skills-head">
+          <div class="reveal">
+            <p class="label">Skills</p>
+            <h2>My Skill <em>Set.</em></h2>
+            <p class="lead">A blend of development, tools, and problem-solving skills I use to build real and user-friendly web experiences.</p>
+          </div>
+          <div class="editor static reveal" aria-label="Skills code">
+            <div class="editor-bar">
+              <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="tabs"><span class="tab is-active">skills.js</span><span class="tab">stack.json</span><span class="tab">tools.js</span></div>
+            </div>
+            <div class="editor-body">
+              <div class="gutter" aria-hidden="true">1
+2
+3
+4
+5</div>
+              <pre class="code"><span class="t-kw">const</span> <span class="t-fn">mySkills</span> = {
+  <span class="t-attr">frontend</span>: [<span class="t-str">"HTML"</span>, <span class="t-str">"CSS"</span>, <span class="t-str">"JavaScript"</span>, <span class="t-str">"React"</span>],
+  <span class="t-attr">backend</span>: [<span class="t-str">"Node.js"</span>, <span class="t-str">"SQL"</span>],
+  <span class="t-attr">tools</span>: [<span class="t-str">"Git"</span>, <span class="t-str">"VS Code"</span>, <span class="t-str">"WordPress"</span>, <span class="t-str">"Shopify"</span>]
+};</pre>
+            </div>
+          </div>
+        </div>
+        <div class="skills-grid" data-stagger>
+          <article class="skill-card"><div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><div><h3>Frontend Development</h3><p>Building responsive and interactive interfaces.</p></div><ul class="pills"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul></article>
+          <article class="skill-card"><div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5" transform="translate(0 -2)"/></svg></div><div><h3>Backend Development</h3><p>Working with server-side logic and databases.</p></div><ul class="pills"><li>Node.js</li><li>SQL</li></ul></article>
+          <article class="skill-card"><div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><div><h3>CMS &amp; Web Platforms</h3><p>Creating and managing websites with popular platforms.</p></div><ul class="pills"><li>WordPress</li><li>Wix</li><li>Shopify</li></ul></article>
+          <article class="skill-card"><div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 20h20"/></svg></div><div><h3>Productivity &amp; Tools</h3><p>Tools I use for development, collaboration and daily work.</p></div><ul class="pills"><li>Git &amp; GitHub</li><li>VS Code</li><li>MS Office</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ EXPERIENCE & EDUCATION ============ -->
+    <section class="section" id="experience">
+      <div class="container timeline-grid">
+        <div class="reveal">
+          <p class="label">Experience</p>
+          <h2>My Professional <em>Journey.</em></h2>
+          <ol class="timeline">
+            <li><time>September 2023 – November 2024</time><h3>Web Developer</h3><p class="org">York Region Educational Services, Canada</p><p>Developed, maintained and enhanced web pages, improved user experiences, and supported website updates and improvements.</p></li>
+          </ol>
+        </div>
+        <div class="reveal">
+          <p class="label">Education</p>
+          <h2>Where I <em>Studied.</em></h2>
+          <ol class="timeline">
+            <li><h3>Bachelor of Engineering in Computer Engineering</h3><p class="org">DY Patil School of Engineering, Pune, India</p></li>
+            <li><h3>Postgraduate Certificate in Web Development</h3><p class="org">Humber College, Toronto, Canada</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <span class="shape shape-arch" aria-hidden="true"></span>
+      <span class="shape shape-circle" aria-hidden="true"></span>
+      <div class="container">
+        <div class="contact-inner reveal">
+          <h2>Have a good idea? Let’s build it <em>together.</em></h2>
+          <p class="lead">I’m open to opportunities, collaborations and interesting projects. Have something in mind? Let’s talk.</p>
+          <a href="mailto:hiralpateldev.30@gmail.com" class="btn btn-primary btn-lg">Get in Touch <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <ul class="contact-info">
+            <li><h3>Email</h3><a href="mailto:hiralpateldev.30@gmail.com">hiralpateldev.30@gmail.com</a></li>
+            <li><h3>GitHub</h3><a href="https://github.com/Hiral3026" target="_blank" rel="noopener">github.com/Hiral3026</a></li>
+            <li><h3>Instagram</h3><a href="https://instagram.com/hiral.webdev" target="_blank" rel="noopener">@hiral.webdev</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

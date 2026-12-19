@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Work | Hiral Patel</title>
+  <meta name="description" content="All projects by Hiral Patel: websites, web apps, React and animation work.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23fff'%3EH.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,700;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="cursor-light" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="index.html" class="logo" aria-label="Hiral Patel, home">H.</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#home" data-section="home">Home</a></li>
+        <li><a href="index.html#about" data-section="about">About</a></li>
+        <li><a href="work.html" data-section="work" class="is-active" aria-current="page">Work</a></li>
+        <li><a href="index.html#skills" data-section="skills">Skills</a></li>
+        <li><a href="index.html#experience" data-section="experience">Experience</a></li>
+        <li><a href="index.html#contact" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <div class="work-intro reveal">
+          <h1 class="page-title">My <em>Work.</em></h1>
+          <p class="lead">A collection of real projects I’ve built, from responsive websites to web apps, React and animation work.</p>
+          <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+        </div>
+        <div class="work-grid" id="projects" aria-live="polite"></div>
+        <p class="empty" id="empty" hidden>New projects in this category are coming soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mini-footer">
+    <div class="container mini-footer-inner">
+      <p>© 2026 Hiral Patel</p>
+      <ul>
+        <li><a href="https://github.com/Hiral3026" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a href="mailto:hiralpateldev.30@gmail.com">Email ↗</a></li>
+        <li><a href="https://instagram.com/hiral.webdev" target="_blank" rel="noopener">Instagram ↗</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="work.js"></script>
+</body>
+</html>
