@@ -51,7 +51,17 @@ const PROJECTS = [
      live: 'https://wanderly-ashen.vercel.app/',
      github: 'https://github.com/Hiral3026/wanderly.git',
      image: 'assets/images/Wanderly.png'
- }
+ },
+
+ {
+    name: "Birthday Cake Animation",
+    description: "An interactive birthday cake animation with engaging visuals and animations.",
+    tags: ["HTML", "CSS", "JavaScript", "Animation"],
+    category: "Creative",
+    live: "https://cake-animation-reveal.vercel.app/",
+    github: "https://github.com/Hiral3026/cake-animation",
+    image: "assets/images/cake-animation.png"
+}
 ];
 
 (() => {
